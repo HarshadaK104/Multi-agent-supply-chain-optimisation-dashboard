@@ -1,0 +1,72 @@
+{
+  "system_state": {
+    "current_time": "2025-10-21 16:28:36.801803",
+    "simulation_step": 50,
+    "active_disruptions": 25,
+    "total_orders": 0,
+    "agent_count": 3,
+    "warehouse_utilization": {
+      "central_warehouse": 0.0
+    }
+  },
+  "agent_count": 3,
+  "product_count": 1,
+  "supplier_count": 2,
+  "warehouse_count": 1,
+  "active_disruptions": 25,
+  "agent_performance": {
+    "sourcing_agent": {},
+    "inventory_agent": {},
+    "logistics_agent": {}
+  },
+  "disruption_statistics": {
+    "total_disruptions": 29,
+    "active_disruptions": 25,
+    "disruption_types": {
+      "transport_delay": 2,
+      "cost_increase": 4,
+      "demand_spike": 2,
+      "weather_delay": 3,
+      "warehouse_outage": 2,
+      "quality_issue": 3,
+      "lead_time_delay": 7,
+      "vehicle_breakdown": 2,
+      "supplier_outage": 4
+    },
+    "average_severity": 0.5690791565756624,
+    "average_duration_hours": 136.55172413793105,
+    "most_common_type": "lead_time_delay"
+  },
+  "adaptation_statistics": {
+    "total_adaptations": 29,
+    "successful_adaptations": 29,
+    "success_rate": 1.0,
+    "strategy_counts": {
+      "use_alternative_routes": 2,
+      "expedite_critical_deliveries": 2,
+      "use_local_distribution": 2,
+      "negotiate_better_terms": 4,
+      "find_alternative_suppliers": 7,
+      "optimize_procurement_quantities": 4,
+      "increase_production_capacity": 2,
+      "expedite_procurement": 2,
+      "implement_demand_management": 2,
+      "wait_for_weather_improvement": 3,
+      "use_weather_resistant_routes": 3,
+      "expedite_when_safe": 3,
+      "redistribute_inventory": 2,
+      "use_temporary_storage": 2,
+      "expedite_repairs": 4,
+      "implement_quality_controls": 3,
+      "implement_rework_processes": 3,
+      "increase_safety_stock": 11,
+      "expedite_critical_orders": 7,
+      "use_local_suppliers": 7,
+      "use_backup_vehicles": 2,
+      "redistribute_loads": 2,
+      "activate_backup_suppliers": 4,
+      "expedite_alternative_sourcing": 4
+    },
+    "most_used_strategy": "increase_safety_stock"
+  }
+}
